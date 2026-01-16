@@ -1,6 +1,6 @@
 {
   "name": "@enso-ui/holidays",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "description": "Basic holidays package",
   "main": "src/bulma/pages/howTo/Index.vue",
   "scripts": {
