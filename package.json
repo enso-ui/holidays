@@ -1,0 +1,50 @@
+{
+  "name": "@enso-ui/holidays",
+  "version": "1.0.0",
+  "description": "Basic holidays package",
+  "main": "src/bulma/pages/howTo/Index.vue",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/enso-ui/holidays.git"
+  },
+  "keywords": [
+    "holidays",
+    "vue"
+  ],
+  "author": "Adrian Ocneanu <aocneanu@gmail.com>",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/enso-ui/holidays/issues"
+  },
+  "homepage": "https://github.com/enso-ui/holidays#readme",
+  "dependencies": {
+    "@enso-ui/card": "^3.0",
+    "@enso-ui/confirmation": "^2.0",
+    "@enso-ui/directives": "^2.0",
+    "@enso-ui/divider": "^2.0",
+    "@enso-ui/select": "^3.0",
+    "@enso-ui/switch": "^2.0.7",
+    "@enso-ui/ui": "^6.0",
+    "@enso-ui/transitions": "^2.0",
+    "@fortawesome/fontawesome-svg-core": "^1.2.2",
+    "@fortawesome/free-regular-svg-icons": "^5.2.0",
+    "@fortawesome/free-solid-svg-icons": "^5.11.2",
+    "@fortawesome/vue-fontawesome": "3.0.0-5",
+    "v-tooltip": "^4.0.0-beta.2",
+    "vue": "^3.0"
+  },
+  "devDependencies": {
+    "@vue/cli-plugin-babel": "5.0.0-beta.6",
+    "@vue/cli-plugin-eslint": "5.0.0-beta.6",
+    "@vue/eslint-config-airbnb": "^5.0.0",
+    "autoprefixer": "^9.6.1",
+    "babel-eslint": "^10.0.1",
+    "cross-env": "^6.0.0",
+    "eslint": "^7.0.0",
+    "eslint-import-resolver-alias": "^1.1.2",
+    "eslint-plugin-vue": "^8.0.0"
+  }
+}
