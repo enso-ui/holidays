@@ -1,8 +1,8 @@
 {
   "name": "@enso-ui/holidays",
   "version": "1.0.0",
-  "description": "Basic holidays package",
-  "main": "src/bulma/pages/howTo/Index.vue",
+  "description": "Holiday management pages for Enso UI",
+  "main": "src/bulma/pages/holidays/Index.vue",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
@@ -15,7 +15,7 @@
     "vue"
   ],
   "author": "Adrian Ocneanu <aocneanu@gmail.com>",
-  "license": "ISC",
+  "license": "MIT",
   "bugs": {
     "url": "https://github.com/enso-ui/holidays/issues"
   },
