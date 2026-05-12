@@ -56,6 +56,9 @@
                                                     {{ holiday.name }}
                                                 </span>
                                                 <span class="tag"
+                                                    v-tooltip="
+                                                        holiday.sunrise_at + ' - ' + holiday.sunset_at
+                                                    "
                                                     :class="holiday.isWorkingDay
                                                         ? 'is-warning'
                                                         : 'is-success'">
