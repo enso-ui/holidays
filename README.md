@@ -1,7 +1,7 @@
 # Holidays
 
 [![License](https://img.shields.io/badge/license-MIT-10b981.svg)](https://github.com/enso-ui/holidays/blob/main/LICENSE)
-[![Stable](https://img.shields.io/badge/stable-1.0.0-2563eb.svg)](https://www.npmjs.com/package/@enso-ui/holidays)
+[![Stable](https://img.shields.io/badge/stable-1.1.1-2563eb.svg)](https://www.npmjs.com/package/@enso-ui/holidays)
 [![Downloads](https://img.shields.io/npm/dm/@enso-ui/holidays.svg)](https://www.npmjs.com/package/@enso-ui/holidays)
 [![Vue](https://img.shields.io/badge/vue-3.x-42b883.svg)](https://vuejs.org/)
 [![JavaScript](https://img.shields.io/badge/javascript-ES2020-f7df1e.svg)](https://developer.mozilla.org/docs/Web/JavaScript)
